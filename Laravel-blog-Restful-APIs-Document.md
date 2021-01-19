@@ -1,15 +1,15 @@
 # Laravel-blog Restful APIs Document
 
 ##### 前台會員
-1. [前台會員-登入](#前台會員-登入)
+1. [前台會員-登入](#前台會員-登入)  --於2021/1/19修改
 2. [前台會員-登出](#前台會員-登出)
 3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
 4. [前台會員-確認手機及驗證碼](#前台會員-確認手機及驗證碼)
-5. [前台會員-送出註冊資訊](#前台會員-送出註冊資訊)
+5. [前台會員-送出註冊資訊](#前台會員-送出註冊資訊)  --於2021/1/19修改
 6. [前台會員-傳送忘記密碼手機驗證碼](#前台會員-傳送忘記密碼手機驗證碼)
 7. [前台會員-確認忘記密碼驗證資訊](#前台會員-確認忘記密碼驗證資訊)
 8. [前台會員-忘記密碼設定新密碼](#前台會員-忘記密碼設定新密碼)
-9. [前台會員-文章列表](#前台會員-文章列表)
+9. [前台會員-文章列表](#前台會員-文章列表)  --於2021/1/19修改
 10. [前台會員-個人文章列表](#前台會員-個人文章列表)
 11. [前台會員-個人文章細節](#前台會員-個人文章細節)
 12. [前台會員-新增個人文章](#前台會員-新增個人文章)
@@ -78,7 +78,7 @@
 ## 前台會員權限
 #### 前台人員-登入
 ```
-[API_URL]: /api/login
+[API_URL]: /frontApi/login
 [Method]: POST
 [Header]:
   Accept application/json (允許接受 json 格式)
@@ -181,19 +181,16 @@
 ```
 #### 前台會員-送出註冊資訊
 ```
-[API_URL]: /api/register/register
+[API_URL]: /frontApi/register
 [Method]: POST
 [Header]:
   Accept application/json (允許接受 json 格式)
 [Input]:
   {
-    "username":"test123456",           //必填
+    "username":"test@test.com",           //必填
     "name":"測試",                     //選填
     "password":"123456",              //必填
     "password_confirmation":"123456"  //必填
-    "sex":"male",                     //選填,男：male、女：female、null
-    "phone":"0912345678",             //必填
-    "validator_code":"123456",       //必填
   }
 [Output]:
   result:
@@ -205,12 +202,6 @@
   {
     "success": true,
     "message": "註冊成功",
-    "data": ""
-  }
-[失敗回應]:
-  {
-    "success": false,
-    "message": "手機號碼錯誤，查無資料。",
     "data": ""
   }
 ```
@@ -315,7 +306,7 @@
 ```
 #### 前台會員-文章列表
 ```
-[API_URL]: /api/articles-list
+[API_URL]: /frontApi/articles-list
 [Method]: GET
 [Header]:
   Accept application/json (允許接受 json 格式)
