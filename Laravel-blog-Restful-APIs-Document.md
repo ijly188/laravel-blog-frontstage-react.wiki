@@ -307,7 +307,7 @@
 ```
 #### 前台會員-取得個人資訊
 ```
-[API_URL]: /frontApi/articles-list
+[API_URL]: /frontApi/member-info
 [Method]: GET
 [Header]:
   Accept application/json (允許接受 json 格式)
