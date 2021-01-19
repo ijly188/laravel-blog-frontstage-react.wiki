@@ -311,6 +311,7 @@
 [Method]: GET
 [Header]:
   Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
 [Input]:
   {
     
